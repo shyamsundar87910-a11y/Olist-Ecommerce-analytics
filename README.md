@@ -36,6 +36,15 @@ This project analyzes e-commerce data using PostgreSQL, SQL, and Microsoft Power
 - Payment Methods
 - Customer Review Scores
 
+## Project Files
+
+The following files are available on Google Drive:
+
+- **Power BI Dashboard (.pbix)**
+- **Project Presentation (.pptx)**
+
+📁 [View Olist Project Files on Google Drive](https://drive.google.com/drive/folders/1_E6TPvUEAIV4vwNGXIjDcKE-WJfLuqmj?usp=drive_link)
+
 ## Database
 Database Name: `ecommerce_analytics`
 
